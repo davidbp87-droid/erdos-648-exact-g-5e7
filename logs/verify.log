@@ -1,0 +1,7 @@
+brute-force DP agreement for table rows n<=2000: OK
+independent Python recomputation agreement up to 200000: OK
+witness chain length 4029, a increasing, P strictly decreasing (17386799 -> 13): OK
+g(5e7)/sqrt(5e7/log 5e7) = 2.399034112541
+negative control (swapped witness terms): detected OK
+negative control (mutated P value): detected OK
+ALL CHECKS PASSED

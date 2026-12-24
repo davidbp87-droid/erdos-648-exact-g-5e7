@@ -1,0 +1,3 @@
+N=50000000 g(N)=4029 first_a_achieving=49969920 ratio_at_N=2.399034112541
+max ratio over 10<=n<=N: 2.429252507356 at n=25601 g=122
+witness chain length 4029 written to data/witness.txt
