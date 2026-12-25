@@ -33,8 +33,12 @@ gcc -O2 -std=c11 -o main main.c -lm && nice -n 10 ./main 50000000 data/g_values.
 ```
 
 ## Caveats
-OEIS A391750 was identified but its b-file extent was not returned by the
-search index used; no claim is made about extending the b-file specifically.
+OEIS A391750 is the associated sequence. Its b-file length could not
+be retrieved from the search index in checks on 2026-12-24/25, so
+**no claim is made that this computation extends the OEIS b-file**,
+and the values to 5*10^7 should not be read as new OEIS terms; the
+claim is only the exact computation, witness chain and empirical
+ratio reported here.
 The asymptotic constant question is not settled by finite data.
 
 ## Authorship and disclosures

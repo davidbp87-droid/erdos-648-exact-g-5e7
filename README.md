@@ -1,5 +1,9 @@
 # Erdős #648 — exact g(n) to n=5*10^7 and empirical constant
 
+**Correction (2026-12-25):** the OEIS A391750 b-file length could
+not be verified in search, so no OEIS-extension claim is made; see
+Caveats.
+
 ## Problem and status
 g(n) = largest t with 2<=a1<...<at<n and P(a1)>...>P(at), P = greatest
 prime factor. Estimate g(n). Cambie (2025) proved g(n) ~ (n/log n)^{1/2} in
@@ -26,8 +30,12 @@ Note the strict a_t<n convention of erdosproblems.com (Cambie's paper uses
 a_t<=n, i.e. his g(n) is this g(n+1)).
 
 ## Caveats
-OEIS A391750 was identified but its b-file extent was not returned by the
-search index used; no claim is made about extending the b-file specifically.
+OEIS A391750 is the associated sequence. Its b-file length could not
+be retrieved from the search index in checks on 2026-12-24/25, so
+**no claim is made that this computation extends the OEIS b-file**,
+and the values to 5*10^7 should not be read as new OEIS terms; the
+claim is only the exact computation, witness chain and empirical
+ratio reported here.
 The asymptotic constant question is not settled by finite data.
 This is a partial finite advance only: the problem remains open, no complete
 solution and no prize eligibility is claimed.
